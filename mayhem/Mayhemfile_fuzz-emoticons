@@ -1,0 +1,10 @@
+project: savantenvs/emot
+target: fuzz-emoticons
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-emoticons/testsuite
+cmds:
+  - cmd: /mayhem/fuzz-emoticons
+    libfuzzer: true
+    max_length: 4096
+    timeout: 10
